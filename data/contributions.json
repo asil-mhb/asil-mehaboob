@@ -1,21 +1,21 @@
 {
   "username": "asil-mehaboob",
-  "generated_at": "2026-12-05T15:35:38Z",
+  "generated_at": "2026-12-06T15:38:02Z",
   "range": {
-    "start": "2025-11-30",
-    "end": "2026-12-05"
+    "start": "2025-12-07",
+    "end": "2026-12-06"
   },
-  "total_contributions": 3626,
-  "active_days": 205,
-  "avg_per_active_day": 17.7,
+  "total_contributions": 3571,
+  "active_days": 200,
+  "avg_per_active_day": 17.9,
   "current_streak": {
-    "length": 1,
-    "start": "2026-12-04",
-    "end": "2026-12-04"
+    "length": 0,
+    "start": null,
+    "end": null
   },
   "longest_streak": {
-    "length": 10,
-    "start": "2025-12-06",
+    "length": 9,
+    "start": "2025-12-07",
     "end": "2025-12-15"
   },
   "best_day": {
@@ -24,12 +24,8 @@
   },
   "monthly": [
     {
-      "month": "2025-11",
-      "total": 14
-    },
-    {
       "month": "2025-12",
-      "total": 209
+      "total": 168
     },
     {
       "month": "2026-01",
@@ -81,41 +77,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 14,
-      "level": 1
-    },
-    {
-      "date": "2025-12-01",
-      "count": 15,
-      "level": 1
-    },
-    {
-      "date": "2025-12-02",
-      "count": 8,
-      "level": 1
-    },
-    {
-      "date": "2025-12-03",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 16,
-      "level": 1
-    },
     {
       "date": "2025-12-07",
       "count": 12,
@@ -1933,6 +1894,11 @@
     },
     {
       "date": "2026-12-05",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-06",
       "count": 0,
       "level": 0
     }
